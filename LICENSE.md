@@ -88,4 +88,10 @@ The author is not responsible for any damage, data loss, or misuse.
 
 ---
 
+<img width="200" height="100" alt="Signature of Author" src="https://qlynk.vercel.app/wiki-images/Deep_Dey_IITK_Image1.jpg" />
+<p>Signature of Author</p>
+
+
+---
+
 By accessing this repository, you agree to all terms stated above.
